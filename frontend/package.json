@@ -1,0 +1,12 @@
+{
+  "name": "ai-email-reply-frontend-tests",
+  "type": "module",
+  "scripts": {
+    "test": "vitest --run"
+  },
+  "devDependencies": {
+    "vitest": "^1.0.0",
+    "jsdom": "^24.0.0",
+    "fast-check": "^3.0.0"
+  }
+}

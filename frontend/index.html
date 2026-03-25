@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AI Email Reply Generator</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="container">
+    <h1>AI Email Reply Generator</h1>
+
+    <label for="email-input">Original Email</label>
+    <textarea id="email-input" placeholder="Paste the email you want to reply to..."></textarea>
+
+    <label for="tone-select">Tone</label>
+    <select id="tone-select">
+      <option value="formal">Formal</option>
+      <option value="casual">Casual</option>
+      <option value="professional" selected>Professional</option>
+    </select>
+
+    <button id="generate-btn">Generate Reply</button>
+
+    <p id="error-msg" hidden></p>
+
+    <label for="reply-output">Generated Reply</label>
+    <textarea id="reply-output" readonly placeholder="Your generated reply will appear here..."></textarea>
+  </main>
+
+  <script src="script.js" defer></script>
+</body>
+</html>

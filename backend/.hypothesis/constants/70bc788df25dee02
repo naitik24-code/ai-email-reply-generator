@@ -1,0 +1,4 @@
+# file: C:\Users\NAITIK PATHAK\Desktop\PROJECT\email\backend\app.py
+# hypothesis_version: 6.151.9
+
+[200, 400, 500, '/generate-reply', 'GEMINI_API_KEY', 'Invalid JSON', 'Invalid tone value', 'POST', '__main__', 'casual', 'email_text', 'error', 'formal', 'gemini-pro', 'professional', 'reply', 'tone']
