@@ -7,27 +7,67 @@
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-  <main class="container">
-    <h1>AI Email Reply Generator</h1>
 
-    <label for="email-input">Original Email</label>
-    <textarea id="email-input" placeholder="Paste the email you want to reply to..."></textarea>
+  <!-- Navbar: Home is active -->
+  <nav class="navbar">
+    <a class="navbar__brand" href="index.html">EmailAI</a>
+    <button class="navbar__toggle" aria-label="Toggle navigation" aria-expanded="false">
+      <span class="hamburger-bar"></span>
+      <span class="hamburger-bar"></span>
+      <span class="hamburger-bar"></span>
+    </button>
+    <ul class="navbar__links">
+      <li><a href="index.html" class="nav-link active">Home</a></li>
+      <li><a href="app.html" class="nav-link">Generator</a></li>
+      <li><a href="contact.html" class="nav-link">Contact Developer</a></li>
+    </ul>
+  </nav>
 
-    <label for="tone-select">Tone</label>
-    <select id="tone-select">
-      <option value="formal">Formal</option>
-      <option value="casual">Casual</option>
-      <option value="professional" selected>Professional</option>
-    </select>
+  <!-- Hero Section -->
+  <section class="hero">
+    <h1 class="hero__headline">Stop Struggling with Emails</h1>
+    <p class="hero__sub">Generate professional replies in seconds with AI</p>
+    <a href="app.html" class="btn btn--primary btn--lg">Get Started</a>
+  </section>
 
-    <button id="generate-btn">Generate Reply</button>
+  <!-- Features Section -->
+  <section class="features">
+    <div class="feature-card">
+      <div class="feature-card__icon">⚡</div>
+      <h3 class="feature-card__title">Instant Replies</h3>
+      <p class="feature-card__desc">Get AI-generated email replies in seconds, not minutes.</p>
+    </div>
+    <div class="feature-card">
+      <div class="feature-card__icon">🎯</div>
+      <h3 class="feature-card__title">Tone Control</h3>
+      <p class="feature-card__desc">Choose Formal, Casual, or Professional to match your voice.</p>
+    </div>
+    <div class="feature-card">
+      <div class="feature-card__icon">🔒</div>
+      <h3 class="feature-card__title">Privacy First</h3>
+      <p class="feature-card__desc">Your emails are never stored or logged.</p>
+    </div>
+  </section>
 
-    <p id="error-msg" hidden></p>
+  <!-- Inline navbar toggle script -->
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      var toggle = document.querySelector('.navbar__toggle');
+      var navbar = document.querySelector('.navbar');
+      var links = document.querySelectorAll('.navbar__links a');
+      if (!toggle || !navbar) return;
+      toggle.addEventListener('click', function () {
+        var isOpen = navbar.classList.toggle('nav-open');
+        toggle.setAttribute('aria-expanded', String(isOpen));
+      });
+      links.forEach(function (link) {
+        link.addEventListener('click', function () {
+          navbar.classList.remove('nav-open');
+          toggle.setAttribute('aria-expanded', 'false');
+        });
+      });
+    });
+  </script>
 
-    <label for="reply-output">Generated Reply</label>
-    <textarea id="reply-output" readonly placeholder="Your generated reply will appear here..."></textarea>
-  </main>
-
-  <script src="script.js" defer></script>
 </body>
 </html>

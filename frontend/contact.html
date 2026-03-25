@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact Developer — AI Email Reply Generator</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Navbar: Contact Developer is active -->
+  <nav class="navbar">
+    <a class="navbar__brand" href="index.html">EmailAI</a>
+    <button class="navbar__toggle" aria-label="Toggle navigation" aria-expanded="false">
+      <span class="hamburger-bar"></span>
+      <span class="hamburger-bar"></span>
+      <span class="hamburger-bar"></span>
+    </button>
+    <ul class="navbar__links">
+      <li><a href="index.html" class="nav-link">Home</a></li>
+      <li><a href="app.html" class="nav-link">Generator</a></li>
+      <li><a href="contact.html" class="nav-link active">Contact Developer</a></li>
+    </ul>
+  </nav>
+
+  <!-- Profile Card -->
+  <main class="contact-page">
+    <section class="profile-card">
+      <h2 class="profile-card__heading">Connect with me</h2>
+      <p class="profile-card__name">Naitik Pathak</p>
+      <p class="profile-card__bio">CS student passionate about building useful tools with AI. I love turning ideas into working products.</p>
+      <a href="mailto:naitikpathak2005@gmail.com" class="btn btn--outline">Email Me</a>
+      <a href="https://www.linkedin.com/in/naitik24" class="btn btn--linkedin" target="_blank" rel="noopener">LinkedIn</a>
+      <a href="https://github.com/naitik24-code" class="btn btn--github" target="_blank" rel="noopener">GitHub</a>
+    </section>
+  </main>
+
+  <!-- Inline navbar toggle script -->
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      var toggle = document.querySelector('.navbar__toggle');
+      var navbar = document.querySelector('.navbar');
+      var links = document.querySelectorAll('.navbar__links a');
+      if (!toggle || !navbar) return;
+      toggle.addEventListener('click', function () {
+        var isOpen = navbar.classList.toggle('nav-open');
+        toggle.setAttribute('aria-expanded', String(isOpen));
+      });
+      links.forEach(function (link) {
+        link.addEventListener('click', function () {
+          navbar.classList.remove('nav-open');
+          toggle.setAttribute('aria-expanded', 'false');
+        });
+      });
+    });
+  </script>
+
+</body>
+</html>
